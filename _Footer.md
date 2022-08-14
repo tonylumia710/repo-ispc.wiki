@@ -1,0 +1,1 @@
+Es una experiencia positiva el poder participar y compartir experiencias con los compañer@s de grupo, aunque hemos quedado algunos en el grupo, deseo seguir compartiendo las actividades en el grupo y poder mejorar las debilidades.
